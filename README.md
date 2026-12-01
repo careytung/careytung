@@ -1,7 +1,7 @@
 # Howdy 🤠
 ## About Me
 
-- 🔱 Studying Graphic Design & Full-Stack Web Development + digital marketing minor @ Arizona State University
+- 🔱 Studying Graphic Design & Full-Stack Web Development + Digital Marketing Minor @ Arizona State University
 - 🤝 Freelance web developer & photographer
 - 💛 Leadership, innovation, empathy
 
